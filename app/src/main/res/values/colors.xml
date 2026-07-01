@@ -1,0 +1,9 @@
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="marciano_green">#2E9E6B</color>
+    <color name="marciano_green_dark">#1F7A50</color>
+    <color name="marciano_green_light">#8BE0B8</color>
+    <color name="marciano_purple">#6C4AB6</color>
+    <color name="marciano_bg">#0E1726</color>
+</resources>

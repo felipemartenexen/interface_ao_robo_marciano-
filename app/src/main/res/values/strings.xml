@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Robô Marciano</string>
+    <string name="robo_marciano">Robô Marciano</string>
+    <string name="subtitulo_principal">Digite uma mensagem e converse com o marciano.</string>
+    <string name="hint_mensagem">Sua mensagem para o robô</string>
+    <string name="enviar">Enviar mensagem</string>
+    <string name="operacoes_matematicas">Operações matemáticas</string>
+    <string name="historico">Histórico de comandos</string>
+    <string name="resposta_titulo">Resposta do Marciano</string>
+    <string name="marciano_respondeu">O Marciano respondeu:</string>
+    <string name="voce_disse">Você enviou: %1$s</string>
+    <string name="voltar_principal">Voltar à tela principal</string>
+    <string name="escolha_operacao">Escolha a operação e informe os dois valores.</string>
+    <string name="somar">Somar (+)</string>
+    <string name="subtrair">Subtrair (−)</string>
+    <string name="multiplicar">Multiplicar (×)</string>
+    <string name="dividir">Dividir (÷)</string>
+    <string name="primeiro_valor">Primeiro valor</string>
+    <string name="segundo_valor">Segundo valor</string>
+    <string name="calcular">Calcular e enviar</string>
+    <string name="erro_valores">Informe dois valores numéricos válidos.</string>
+    <string name="historico_vazio">Nenhum comando foi enviado ainda.\nEnvie uma mensagem na tela principal.</string>
+    <string name="historico_dica">Toque em um item para reenviar o comando ao robô.</string>
+</resources>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/principalFragment">
+
+    <fragment
+        android:id="@+id/principalFragment"
+        android:name="com.mapiaeng.marciano.ui.PrincipalFragment"
+        android:label="@string/app_name">
+        <action
+            android:id="@+id/action_principal_to_resposta"
+            app:destination="@id/respostaFragment" />
+        <action
+            android:id="@+id/action_principal_to_operacao"
+            app:destination="@id/operacaoFragment" />
+        <action
+            android:id="@+id/action_principal_to_historico"
+            app:destination="@id/historicoFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/respostaFragment"
+        android:name="com.mapiaeng.marciano.ui.RespostaFragment"
+        android:label="@string/resposta_titulo">
+        <argument
+            android:name="comando"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="operacao"
+            app:argType="boolean"
+            android:defaultValue="false" />
+        <argument
+            android:name="operando1"
+            app:argType="float"
+            android:defaultValue="0.0" />
+        <argument
+            android:name="operando2"
+            app:argType="float"
+            android:defaultValue="0.0" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/operacaoFragment"
+        android:name="com.mapiaeng.marciano.ui.OperacaoFragment"
+        android:label="@string/operacoes_matematicas">
+        <action
+            android:id="@+id/action_operacao_to_resposta"
+            app:destination="@id/respostaFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historicoFragment"
+        android:name="com.mapiaeng.marciano.ui.HistoricoFragment"
+        android:label="@string/historico">
+        <action
+            android:id="@+id/action_historico_to_resposta"
+            app:destination="@id/respostaFragment" />
+    </fragment>
+</navigation>
